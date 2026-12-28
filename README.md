@@ -10,7 +10,7 @@ I build and evaluate language-model systems that connect external knowledge to p
 
 **Knowledge-grounded retrieval:**  RAG pipelines for retrieving information from Norwegian regulatory and legal documents.
 
-**Evaluation and reliability:**Experimental evaluation, classification performance, uncertainty, and analysis of failure modes.
+**Evaluation and reliability:**   Experimental evaluation, classification performance, uncertainty, and analysis of failure modes.
 
 **Document intelligence:** Structured extraction, evidence extraction, and rule-based assessment of regulated documents.
 
@@ -27,7 +27,7 @@ I build and evaluate language-model systems that connect external knowledge to p
 
 ## Current Focus
 
-**Extending the Cohen benchmark study on evaluation design and expert-versus-automatic MeSH indexing.
+**Extending the Cohen benchmark study on evaluation design and expert-versus-mechanical MeSH assignment.
 
 **Improving reproducibility and evaluation documentation for biomedical NLP projects.
 
